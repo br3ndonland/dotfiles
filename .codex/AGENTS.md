@@ -20,6 +20,8 @@
 
 - Pushing commits to a feature branch is pre-authorized, including force-pushing after a rebase: push as soon as the commits are committed and validated, without asking for confirmation, and do not ask again for later pushes on the same branch. Use `--force-with-lease` rather than `--force`.
 - Unless project-specific authorization has been given, do not create Git commits on `main` or Git push to `main`; always work on a feature branch.
+- Squash, reorder, split, or reword existing commits with `git rebase`. Do not rebuild them with plumbing such as `git commit-tree`, which ignores `commit.gpgsign` and leaves commits unsigned.
+- Sign every commit with a key registered to my GitHub account. Before each push, run `git log --format='%h %G? %s' @{upstream}..` (or use the base branch if there is no upstream) and re-sign any commit marked `N`.
 - Apply the following message format only to commits created directly with `git commit`. For GitHub PR squash merges, use the squash merge instructions below.
 
   ```text

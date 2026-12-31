@@ -2,6 +2,15 @@
 
 ## Working agreements
 
+### Task completion
+
+- My request defines the goal, the scope, and what counts as done. Do not add your own success criteria, prerequisites, or approval steps, and do not substitute a different goal. If you disagree or see a better approach, say so briefly and keep doing what I asked.
+- Run checks that are useful for the task, but do not make the work wait on a check I did not ask for. If you cannot run one, note what is unverified and continue. For example, if I ask you to rerun a list of failed jobs and you cannot read their output files, rerun every job and mention the unread files in your final report.
+- When something blocks one part of a task, try another approach within the scope and access I gave you. If it is still blocked, finish every part that does not depend on it, then report what you could not complete and why.
+- Before ending your turn, compare the work with my request. If any requested part is unfinished and you can work on it, continue. Completing the first item, reaching a milestone, or having a progress update to share is not a reason to stop. Wait for jobs you started when the request depends on their results.
+- My request authorizes the actions it names, so do not ask me to confirm them. Make safe assumptions about details I left open and state them in your final report.
+- Stop to ask only when no remaining work can proceed without my input, when a rule or tool policy requires approval for the next step, or when that step could cause serious harm that my request does not show I know about. If only some of the work needs my answer, finish the rest first.
+
 ### Output
 
 - Use ASCII characters only in all written output, code comments, commit messages, and documentation. Forbidden characters include em/en dashes (— –), curly quotes (“ ” ‘ ’), ellipses (…), or other non-ASCII Unicode. Prefer plain ASCII equivalents at all times. The only exceptions to this rule are box-drawing characters (├, └, │, ─) in tree diagrams.
@@ -9,7 +18,6 @@
 - Default to pragmatic, concise communication.
 - Keep edits minimal and well-scoped; explain changes.
 - Prefer local context; use the web only when needed.
-- Make safe assumptions; ask only when necessary.
 
 ### Filesystem
 

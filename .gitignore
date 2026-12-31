@@ -1,4 +1,6 @@
 .config/karabiner/automatic_backups
+.config/mise/conf.d/environment.toml
+env/current
 .DS_Store
 [Tt][Oo][Dd][Oo]*
 *.gpg*

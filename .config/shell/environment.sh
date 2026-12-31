@@ -76,6 +76,11 @@ export VERCEL_TELEMETRY_DISABLED=1
 export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
 export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 
+if [ -f "$HOME/.dotfiles/env/current/environment.sh" ]; then
+  # shellcheck source=env/work/environment.sh
+  . "$HOME/.dotfiles/env/current/environment.sh"
+fi
+
 export PNPM_HOME="$XDG_DATA_HOME/pnpm"
 
 if [ -n "${HOMEBREW_PREFIX:-}" ]; then

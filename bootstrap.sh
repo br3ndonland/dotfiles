@@ -393,7 +393,6 @@ log_no_sudo "Checking out $strap_dotfiles_branch_name in $HOME/.dotfiles."
 # shellcheck disable=SC2086
 (
   cd "$HOME/.dotfiles"
-  git stash
   git fetch $Q
   git checkout "$strap_dotfiles_branch_name"
   git pull $Q --rebase --autostash

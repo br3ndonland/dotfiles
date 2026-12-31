@@ -1,0 +1,3 @@
+[tools]
+"pipx:crp" = "latest"
+"pipx:torf-cli" = "latest"

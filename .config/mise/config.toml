@@ -103,6 +103,7 @@ run = 'cd "{{vars.dotfiles_root}}" && scripts/tombi.sh format'
 [tools]
 # https://mise.jdx.dev/configuration.html#scopes
 # https://mise.jdx.dev/dev-tools/
+# Tools that differ by environment are in env/*/mise.toml.
 #
 # signature verification tools
 cosign = "prefix:3"
@@ -119,12 +120,7 @@ python = [
 ruby = "3"
 rust = "latest"
 # registry tools from other backends
-# amazon-ecr-credential-helper = "latest"
 # argocd = "prefix:3"
-# aws-iam-authenticator = "latest"
-# awscli = "prefix:2"
-# eksctl = "latest"
-# gcloud = "latest"
 gh = "latest"
 helm = "prefix:3"
 jq = "latest"
@@ -148,8 +144,6 @@ uv = { minimum_release_age = "6h", version = "prefix:0.13" }
 # vault = "prefix:2"
 yt-dlp = "latest"
 # non-registry tools from specific backends
-# "go:github.com/tailscale/hujson/cmd/hujsonfmt" = "latest"
-# "npm:agent-browser" = "latest"
 # "npm:@kilocode/cli" = "latest"
 "npm:pnpm" = { allow_builds = ["pnpm"], minimum_release_age = "6h", version = "prefix:12" }
 "npm:prettier" = "prefix:3"
@@ -157,9 +151,5 @@ yt-dlp = "latest"
 # "npm:vercel" = "latest"
 # "pipx:ansible" = "prefix:14"
 "pipx:basedpyright" = "prefix:1"
-"pipx:crp" = "latest"
 "pipx:hatch" = "prefix:1.18"
-# "pipx:modal" = "prefix:1"
-# "pipx:prefect" = "prefix:3"
 "pipx:tombi" = "latest"
-"pipx:torf-cli" = "latest"

@@ -67,7 +67,9 @@ format = ssh
 
 [gpg "ssh"]
 allowedsignersfile = ~/.ssh/allowed_signers
-program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+
+[include]
+path = ~/.dotfiles/env/current/gitconfig
 
 [init]
 defaultbranch = main
@@ -100,4 +102,3 @@ sort = -taggerdate:iso
 [user]
 name = Brendon Smith
 email = 26674818+br3ndonland@users.noreply.github.com
-signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMCwzZoq3tQx2P4PRgtaxhq/pqxJCdxQvel7MqBSs5ui

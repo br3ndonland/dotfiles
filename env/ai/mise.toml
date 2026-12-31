@@ -1,0 +1,4 @@
+[tools]
+"npm:agent-browser" = "latest"
+"pipx:crp" = "latest"
+"pipx:torf-cli" = "latest"

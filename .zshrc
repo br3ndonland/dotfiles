@@ -107,6 +107,11 @@ fi
   fi
 }
 
+if [[ -f $HOME/.dotfiles/env/current/interactive.zsh ]]; then
+  # shellcheck source=env/work/interactive.zsh
+  source $HOME/.dotfiles/env/current/interactive.zsh
+fi
+
 # completions
 if [[ $TERM_PROGRAM != "WarpTerminal" ]]; then
   if type brew &>/dev/null && [[ -d $HOMEBREW_PREFIX ]]; then

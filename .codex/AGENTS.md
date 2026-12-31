@@ -16,17 +16,6 @@
 - When deleting files or directories, prefer `trash` as a safer default instead of `rm -rf`; use permanent deletion only with explicit user approval.
 - When working with temporary files, do not use `/private`. Use `/tmp` or the directory given by `$TMPDIR` instead.
 
-### Shell commands
-
-- Run commands directly when possible so approval rules can match the executable and its arguments.
-- Do not add explicit shell wrappers such as `/bin/zsh -lc`, `zsh -lc`, or equivalents unless the command specifically requires login-shell initialization.
-- When shell syntax is necessary, use the execution tool's existing shell instead of starting a nested shell.
-
-### Git worktrees
-
-- Codex-managed worktrees must use the default location `~/.codex/worktrees` and must not be created in `.worktrees`.
-- ChatGPT and Codex must use the ChatGPT desktop app Worktree or Handoff controls for task isolation.
-
 ### Git commits
 
 - Pushing commits to a feature branch is pre-authorized, including force-pushing after a rebase: push as soon as the commits are committed and validated, without asking for confirmation, and do not ask again for later pushes on the same branch. Use `--force-with-lease` rather than `--force`.

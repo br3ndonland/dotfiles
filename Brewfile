@@ -1,6 +1,6 @@
 cask_args appdir: "/Applications", require_sha: true
 
-# tap "ampcode/tap"
+# tap "ampcode/tap", trusted: { formula: "ampcode" }
 
 # brew "ampcode"
 brew "bash"

@@ -65,11 +65,9 @@ symlink_repo_dotfiles() {
     "$DOT_DIR/.config/mise/conf.d/environment.toml"
   mkdir -p "$HOME/.local/bin"
   # symlink agent scripts for non-interactive shells
-  for AGENT_SCRIPT in adversarial_review gh_pr_threads; do
-    symlink_file \
-      "$DOT_DIR/.config/shell/functions/$AGENT_SCRIPT" \
-      "$HOME/.local/bin"
-  done
+  symlink_file \
+    "$DOT_DIR/.config/shell/functions/gh_pr_threads" \
+    "$HOME/.local/bin"
   ln -nsf "$DOT_DIR/Brewfile" "$HOME/.Brewfile"
 }
 

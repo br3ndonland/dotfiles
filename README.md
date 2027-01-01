@@ -8,6 +8,7 @@ Brendon Smith ([br3ndonland](https://github.com/br3ndonland))
   - [What](#what)
   - [Why](#why)
   - [How](#how)
+- [Environments](#environments)
 - [Hardware](#hardware)
 - [macOS](#macos)
 - [Homebrew package management](#homebrew-package-management)
@@ -65,7 +66,7 @@ The following environment variables can be used to configure `bootstrap.sh`, and
 - `STRAP_GITHUB_USER`: username on GitHub or other remote from which dotfiles repo will be cloned. Defaults to my GitHub username, so you should set this if you're not me.
 - `STRAP_DOTFILES_URL`: URL from which the dotfiles repo will be cloned. Defaults to `https://github.com/$STRAP_GITHUB_USER/dotfiles`, but any [Git-compatible URL](https://www.git-scm.com/docs/git-clone#_git_urls) can be used, so long as it is accessible at the time the script runs.
 - `STRAP_DOTFILES_BRANCH`: Git branch to check out after cloning dotfiles repo. Defaults to `main`.
-- `DOTFILES_ENV`: [environment](#environments) to set up (`main`, `ai`, or `work`). Defaults to the environment previously selected on the machine. If there is none, `symlink.sh` will prompt for it, or use `main` when not running in a terminal.
+- `DOTFILES_ENV`: [environment](#environments) to set up. Defaults to the environment previously selected on the machine. If there is none, `symlink.sh` will prompt for it, or use `main` when not running in a terminal.
 
 There are some additional variables for advanced usage. Consult the [`bootstrap.sh`](bootstrap.sh) script to see all supported variables.
 
@@ -78,9 +79,9 @@ The following list is a brief summary of permissions related to `bootstrap.sh`.
 - After Homebrew setup, commands such as `brew bundle install --global` should be run from the same user account used for setup. Attempts to run `brew` commands from another user account will result in errors, because directories that need to be updated are owned by the setup account. If access to the setup account is not routinely available, an alternative approach could be to change ownership of Homebrew directories to a group that includes the user account used for Homebrew setup as well as other users that need to run Homebrew commands.
 - `bootstrap.sh` can run with limited functionality on non-admin and non-`sudo` user accounts. A plausible use case could exist in which an admin runs `bootstrap.sh` to configure the system initially, then a non-admin runs `bootstrap.sh` to configure their own account. In this use case, the non-admin user should not need admin or `sudo` privileges, because all the pertinent setup (FileVault disk encryption, XCode developer tools, Homebrew, etc) is already complete.
 
-#### Environments
+## Environments
 
-Most configuration is shared by all machines. Differences among environments are stored in `env/main`, `env/ai`, and `env/work`. To select an environment, or to switch to another one, run [`symlink.sh`](scripts/symlink.sh) with `DOTFILES_ENV`:
+Most configuration is shared by all machines. Differences among environments are stored in the [`env`](env) directory, with one subdirectory for each environment. To select an environment, or to switch to another one, run [`symlink.sh`](scripts/symlink.sh) with `DOTFILES_ENV`:
 
 ```sh
 DOTFILES_ENV=work ~/.dotfiles/scripts/symlink.sh

@@ -88,6 +88,8 @@ DOTFILES_ENV=work ~/.dotfiles/scripts/symlink.sh
 
 The script points the `env/current` symlink at the selected environment. Git ignores this symlink, and later runs of `symlink.sh` and `bootstrap.sh` reuse it, so `DOTFILES_ENV` is only needed once per machine. To see which environment is selected, run `readlink ~/.dotfiles/env/current`. After selecting an environment, run `brew bundle install --global` and `mise install` to install its packages, and restart the shell.
 
+Paths that start with a dot mirror the home directory and contain complete files, which replace any shared file at the same path. Files at the top level of `env/<name>/` contain only the settings that differ, and are added to a shared file.
+
 | File in `env/<name>/` | How it is used |
 | --- | --- |
 | `.config/` | Symlinked into the home directory, replacing any shared file |

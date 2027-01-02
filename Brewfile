@@ -51,8 +51,6 @@ cask "amp-app" if ai || work
 cask "bitwarden" if work
 cask "brave-browser"
 cask "chatgpt" if ai || work
-cask "claude-code" if work
-cask "claude" if work
 cask "codex" if ai || work
 cask "font-recursive-code"
 cask "handy" if ai || work

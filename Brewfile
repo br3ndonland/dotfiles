@@ -54,7 +54,6 @@ cask "codex" if ai || work
 cask "font-recursive-code"
 cask "handy" if ai || work
 cask "homebrew-app"
-# cask "karabiner-elements"
 cask "keymapp", args: { appdir: "~/Applications", require_sha: false }
 cask "kitty"
 cask "linear" if work
@@ -65,20 +64,14 @@ cask "postico" if work
 cask "proton-drive" unless work
 cask "protonvpn"
 cask "prusaslicer" if ai || work
-# cask "rstudio"
 cask "session-manager-plugin" if work
 cask "slack" if work
 cask "tailscale-app" if work
-# cask "visual-studio-code"
 cask "vlc"
 cask "vscodium"
 cask "warp"
-# cask "zed-delta"
-# cask "zed"
-# cask "zoom"
 cask "zotero" unless work
 
-# mas "1password", id: 1333542190
 unless work
   mas "1password for safari", id: 1569813296
   mas "bear", id: 1091189122

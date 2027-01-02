@@ -120,12 +120,9 @@ python = [
 ruby = "3"
 rust = "latest"
 # registry tools from other backends
-# argocd = "prefix:3"
 gh = "latest"
 helm = "prefix:3"
 jq = "latest"
-k9s = "latest"
-# kubeconform = "latest"
 kubectl = "prefix:1"
 minikube = "latest"
 # opa = "prefix:1"

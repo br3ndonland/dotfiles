@@ -1,9 +1,11 @@
 [tools]
 amazon-ecr-credential-helper = "latest"
+argocd = "prefix:3"
 aws-iam-authenticator = "latest"
 awscli = "prefix:2"
 eksctl = "latest"
 gcloud = "latest"
+k9s = "latest"
 "go:github.com/tailscale/hujson/cmd/hujsonfmt" = "latest"
 "npm:agent-browser" = "latest"
 "pipx:modal" = "prefix:1"
